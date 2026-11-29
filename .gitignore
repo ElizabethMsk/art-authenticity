@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data (хранится на Google Drive)
+raw_data/
+processed_data/
+*.jpg
+*.png
+*.jpeg
+*.zip
+
+# Models (слишком большие для GitHub)
+*.pth
+*.pt
+*.h5
+*.onnx
+models/
+checkpoints/
+
+# Secrets
+kaggle.json
+.env
+*.key
